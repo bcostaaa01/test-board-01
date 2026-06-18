@@ -1,0 +1,823 @@
+{
+  "project": {
+    "id": "ee85ac15-45a0-4f96-aa30-f18270207359",
+    "name": "My First Board",
+    "description": "Welcome to StickyFlow! This is your personal workspace.",
+    "export_timestamp": "2026-06-18T14:43:04.967Z",
+    "export_type": "stickyflow_canvas_v1"
+  },
+  "canvas": {
+    "dimensions": {
+      "width": 1920,
+      "height": 945,
+      "scale": 1
+    },
+    "entities": {
+      "notes": [],
+      "texts": [],
+      "shapes": [
+        {
+          "id": "2bc58271-cf5e-4027-9120-4a6b05116665",
+          "type": "shape",
+          "x": 3148,
+          "y": 305,
+          "w": 288,
+          "h": 120,
+          "shapeType": "pill",
+          "color": "#111827",
+          "strokeColor": "#FFFFFF",
+          "strokeWidth": 2,
+          "text": "Antrag genehmigt",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1we",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "b2e414cc-8a88-4951-9c23-7bf89e867927",
+          "type": "shape",
+          "x": 2660,
+          "y": 295,
+          "w": 288,
+          "h": 140,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#cb6938"
+              },
+              {
+                "position": 100,
+                "color": "#c4761c"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "Genehmigung erforderlich?",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wf",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "445c7484-905b-4dd1-bf92-4db284aa44ea",
+          "type": "shape",
+          "x": 2172,
+          "y": 305,
+          "w": 288,
+          "h": 120,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#d25d53"
+              },
+              {
+                "position": 100,
+                "color": "#cb6938"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "Vertretung festlegen",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wg",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "287053ad-9c00-4904-bc40-1e971c956dbf",
+          "type": "shape",
+          "x": 1684,
+          "y": 295,
+          "w": 288,
+          "h": 140,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#d25974"
+              },
+              {
+                "position": 100,
+                "color": "#d25d53"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "\u00dcberschneidungen im Team?",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wh",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "81d479de-5999-4948-8711-fb9b17400290",
+          "type": "shape",
+          "x": 1196,
+          "y": 305,
+          "w": 288,
+          "h": 120,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#cd5996"
+              },
+              {
+                "position": 100,
+                "color": "#d25974"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "Team\u00fcberpr\u00fcfung",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wi",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "746604a8-6d03-4cfe-ab1d-63a5de5bdf70",
+          "type": "shape",
+          "x": 708,
+          "y": 675,
+          "w": 288,
+          "h": 120,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#c85ab9"
+              },
+              {
+                "position": 100,
+                "color": "#cd5996"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "Antrag abgelehnt",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wj",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "88cb466e-4737-4797-95bd-631c7a8030f8",
+          "type": "shape",
+          "x": 708,
+          "y": 295,
+          "w": 288,
+          "h": 140,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#c35bdc"
+              },
+              {
+                "position": 100,
+                "color": "#c85ab9"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "Resturlaub verf\u00fcgbar?",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wk",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        },
+        {
+          "id": "e43c425a-b5e8-4634-99be-d04a7e5b5bb4",
+          "type": "shape",
+          "x": 220,
+          "y": 305,
+          "w": 288,
+          "h": 120,
+          "shapeType": "pill",
+          "color": {
+            "type": "gradient",
+            "angle": 34,
+            "stops": [
+              {
+                "position": 0,
+                "color": "#be5cff"
+              },
+              {
+                "position": 100,
+                "color": "#c35bdc"
+              }
+            ]
+          },
+          "strokeColor": "transparent",
+          "strokeWidth": 0,
+          "text": "Urlaubsantrag erstellen",
+          "textColor": "#FFFFFF",
+          "rotation": 0,
+          "fontSize": 26,
+          "fontWeight": "normal",
+          "textAlign": "center",
+          "textVerticalAlign": "middle",
+          "cornerRadius": null,
+          "fontFamily": null,
+          "shadowStyle": null,
+          "dash": [],
+          "hasShadow": false,
+          "layer_group": "background",
+          "order_key": "c1wl",
+          "is_visible": true,
+          "is_locked": false,
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801"
+        }
+      ],
+      "frames": [
+        {
+          "id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "type": "frame",
+          "x": 140,
+          "y": 205,
+          "w": 3376,
+          "h": 680,
+          "title": "Generated Flow",
+          "strokeColor": "#9b42df",
+          "strokeWidth": 2,
+          "dash": [],
+          "cornerRadius": 12,
+          "fillColor": "rgba(155, 66, 223, 0.05)",
+          "textColor": "#9b42df",
+          "fontSize": 14,
+          "fontWeight": "bold",
+          "layer_group": "background",
+          "order_key": "c1we",
+          "is_visible": true,
+          "is_locked": false
+        }
+      ],
+      "links": [
+        {
+          "id": "1919e751-e4cc-4a1c-aae2-5c39eb58fed5",
+          "from": "b2e414cc-8a88-4951-9c23-7bf89e867927",
+          "to": "2bc58271-cf5e-4027-9120-4a6b05116665",
+          "type": "link",
+          "weight": null,
+          "text": "ja",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "right",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#c4761c"
+                },
+                {
+                  "position": 100,
+                  "color": "#c4761c"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "7c928c71-2d48-4833-8a80-96c18b1d47a2",
+          "from": "b2e414cc-8a88-4951-9c23-7bf89e867927",
+          "to": "746604a8-6d03-4cfe-ab1d-63a5de5bdf70",
+          "type": "link",
+          "weight": null,
+          "text": "nein",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "top",
+            "offset": 0.8199999999999998
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#c4761c"
+                },
+                {
+                  "position": 100,
+                  "color": "#c85ab9"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "66e5dc4a-4cbf-4d22-a603-dff8b163b018",
+          "from": "445c7484-905b-4dd1-bf92-4db284aa44ea",
+          "to": "b2e414cc-8a88-4951-9c23-7bf89e867927",
+          "type": "link",
+          "weight": null,
+          "text": "weiter",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "right",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#cb6938"
+                },
+                {
+                  "position": 100,
+                  "color": "#cb6938"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "47bf551e-1679-4b62-af47-c568c3134e44",
+          "from": "287053ad-9c00-4904-bc40-1e971c956dbf",
+          "to": "445c7484-905b-4dd1-bf92-4db284aa44ea",
+          "type": "link",
+          "weight": null,
+          "text": "nein",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "right",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#d25d53"
+                },
+                {
+                  "position": 100,
+                  "color": "#d25d53"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "2aca28bc-1bc4-4d8c-a314-6df6c3cf7d57",
+          "from": "287053ad-9c00-4904-bc40-1e971c956dbf",
+          "to": "746604a8-6d03-4cfe-ab1d-63a5de5bdf70",
+          "type": "link",
+          "weight": null,
+          "text": "ja",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "top",
+            "offset": 0.49999999999999994
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#d25d53"
+                },
+                {
+                  "position": 100,
+                  "color": "#c85ab9"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "3fe50e9c-19bb-4d15-b782-e9cfb7caeb1b",
+          "from": "81d479de-5999-4948-8711-fb9b17400290",
+          "to": "287053ad-9c00-4904-bc40-1e971c956dbf",
+          "type": "link",
+          "weight": null,
+          "text": "weiter",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "right",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#d25974"
+                },
+                {
+                  "position": 100,
+                  "color": "#d25974"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "d2af2832-1e05-49b4-af67-09338f598207",
+          "from": "746604a8-6d03-4cfe-ab1d-63a5de5bdf70",
+          "to": "e43c425a-b5e8-4634-99be-d04a7e5b5bb4",
+          "type": "link",
+          "weight": null,
+          "text": "Korrektur erforderlich",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#cd5996"
+                },
+                {
+                  "position": 100,
+                  "color": "#be5cff"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "4555cfd3-0231-4b8d-96bf-a4bdc994e795",
+          "from": "88cb466e-4737-4797-95bd-631c7a8030f8",
+          "to": "81d479de-5999-4948-8711-fb9b17400290",
+          "type": "link",
+          "weight": null,
+          "text": "ja",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "right",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#c85ab9"
+                },
+                {
+                  "position": 100,
+                  "color": "#cd5996"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "b466c3d4-db15-4053-9f65-1ae3b0f82515",
+          "from": "88cb466e-4737-4797-95bd-631c7a8030f8",
+          "to": "746604a8-6d03-4cfe-ab1d-63a5de5bdf70",
+          "type": "link",
+          "weight": null,
+          "text": "nein",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "top",
+            "offset": 0.18
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#c85ab9"
+                },
+                {
+                  "position": 100,
+                  "color": "#c85ab9"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        },
+        {
+          "id": "fc42b0e1-71f5-48c9-8a24-380fcd41e48e",
+          "from": "e43c425a-b5e8-4634-99be-d04a7e5b5bb4",
+          "to": "88cb466e-4737-4797-95bd-631c7a8030f8",
+          "type": "link",
+          "weight": null,
+          "text": "weiter",
+          "showWeight": true,
+          "showText": true,
+          "segmentOffsets": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fromPoint": {
+            "side": "right",
+            "offset": 0.5
+          },
+          "toPoint": {
+            "side": "left",
+            "offset": 0.5
+          },
+          "parent_frame_id": "2fa8eae5-6e87-48bc-87f9-87d9afaab801",
+          "style": {
+            "color": {
+              "type": "gradient",
+              "angle": 90,
+              "stops": [
+                {
+                  "position": 0,
+                  "color": "#c35bdc"
+                },
+                {
+                  "position": 100,
+                  "color": "#c35bdc"
+                }
+              ]
+            },
+            "strokeWidth": 3,
+            "arrowDirection": "forward",
+            "pathType": "orthogonal"
+          }
+        }
+      ]
+    },
+    "statistics": {
+      "total_notes": 0,
+      "total_texts": 0,
+      "total_shapes": 8,
+      "total_frames": 1,
+      "total_links": 10,
+      "weighted_links": 0,
+      "labeled_links": 10
+    }
+  },
+  "team": {
+    "members": [],
+    "total_count": 0
+  }
+}
